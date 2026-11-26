@@ -67,8 +67,7 @@
   function fmtDate(iso) {
     var d = new Date(iso);
     if (isNaN(d)) { return ""; }
-    return d.toLocaleDateString(undefined, { month: "short", day: "numeric" }) + ", " +
-      d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+    return d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
   }
   function heading(n) {
     var h = sectionEls[n] && sectionEls[n].querySelector("h1,h2,h3");
